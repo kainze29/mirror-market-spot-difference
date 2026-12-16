@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirror Market: The Night Bazaar of Almosts</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAvUlEQVR4nO2XsRGAIAxFgzqAQ+gMtq7PDMzCaWWhAklIiHrn7yzgv3xiDtw0rhs8qO5J8x8AAGCoWRR8PH3PS28DcDXWEAmgZCypHoDQAy3NUYAWkZMBLMyLAJg04s8CWFWfBbDUDcCy+iSAtX6AagCtXvluAs0AOBNO4xjECUghkgBac74agCtJClkAbgrBxyxICdBhDxONRisVgx6BtB+w9aRL6bEJJw0qOOtaTgHhJlb1MNH8Td83iq21Az7aOBTFZYrVAAAAAElFTkSuQmCC">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <div id="game-title">Mirror Market</div>
+      <div id="game-subtitle">The Night Bazaar of Almosts · 14 scenes · 210 differences</div>
+    </div>
+    <div id="scene-heading">
+      <div id="scene-name">Lantern Night Market</div>
+      <div id="scene-place">Stop 1</div>
+    </div>
+    <div id="counter-box">
+      <div id="counter">0 of 15 found</div>
+      <div id="remain">15 remain</div>
+    </div>
+    <div id="score-box">
+      <div id="score">Score 0</div>
+      <div id="combo">Combo ×1 · Strikes 0</div>
+    </div>
+  </header>
+
+  <div id="timer-row">
+    <div id="mode-label">Grand Tour</div>
+    <div id="timer-track"><div id="timer-fill"></div></div>
+    <div id="timer-text">0:00</div>
+  </div>
+
+  <main id="stage">
+    <figure class="panel-wrap" id="wrap-left">
+      <canvas id="panel-left" width="600" height="450"></canvas>
+      <figcaption>THE BAZAAR</figcaption>
+    </figure>
+    <div id="versus">vs</div>
+    <figure class="panel-wrap" id="wrap-right">
+      <canvas id="panel-right" width="600" height="450"></canvas>
+      <figcaption>THE ALMOST</figcaption>
+    </figure>
+
+    <section id="overlay" class="hidden" aria-live="polite"></section>
+  </main>
+
+  <footer id="controls">
+    <div class="control-group" id="mode-group">
+      <button data-mode="tour" class="mode-btn active">Grand Tour</button>
+      <button data-mode="blitz" class="mode-btn">Blitz 90s</button>
+      <button data-mode="zen" class="mode-btn">Zen</button>
+    </div>
+    <div class="control-group" id="hint-group">
+      <button id="btn-lantern" class="hint-btn">Lantern hint <span id="charges-lantern">×3</span></button>
+      <button id="btn-whisper" class="hint-btn">Whisper <span id="charges-whisper">×3</span></button>
+      <button id="btn-blink" class="hint-btn">Second Look <span id="charges-blink">×2</span></button>
+      <button id="btn-magnifier" class="hint-btn">Magnifier</button>
+    </div>
+    <div class="control-group">
+      <button id="btn-map">Scene map</button>
+      <button id="btn-pause">Pause</button>
+      <button id="btn-sound">Sound on</button>
+      <button id="btn-help">How to play</button>
+    </div>
+  </footer>
+  <div id="message">Click a difference on either picture. Fifteen almosts hide in every scene.</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
